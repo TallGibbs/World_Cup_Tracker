@@ -36,7 +36,7 @@ const WC = {
     "phase": "final",
     "where": "Spain are the FIFA World Cup 2026 champions, beating holders Argentina 1-0 in the final at MetLife Stadium, New Jersey, on Jul 19. England took third place, beating France 6-4 in the play-off in Miami Gardens on Jul 18. The tournament is complete.",
     "standNote": "Final group tables - all 12 groups. Our teams' groups are pinned to the top.",
-    "updated": "November 23, 2026"
+    "updated": "November 30, 2026"
   },
   "next": {
     "tournament": "FIFA Women's World Cup 2027",
@@ -53,7 +53,7 @@ const WC = {
       "Spain arrive as holders, having won their first women's title in 2023.",
       "Group tables, matchday pages and a knockout bracket return to this site once the draw is made."
     ],
-    "source": "Wikidata Q64979822 (P580 start time 2027-06-24, P582 end time 2027-07-25, P17 country Brazil), cross-checked against the Wikipedia infobox for the 2027 FIFA Women's World Cup (dates 24 June to 25 July, 32 teams, 8 venues). Retrieved 2026-07-23 and re-checked 2026-11-23 with the claims unchanged. ESPN's fifa.wwc API still reports 2023 as its latest season - its seasons endpoint lists 2003 through 2023 and no 2027 season at all, and a June and July 2027 scoreboard query returns no events - so as of 2026-11-23 no Tier 1-3 structured source carries the 2027 match schedule yet."
+    "source": "Wikidata Q64979822 (P580 start time 2027-06-24, P582 end time 2027-07-25, P17 country Brazil), cross-checked against the Wikipedia infobox for the 2027 FIFA Women's World Cup (dates 24 June to 25 July, 32 teams, 8 venues). Retrieved 2026-07-23 and re-checked 2026-11-30 with the claims unchanged. ESPN's fifa.wwc API still reports 2023 as its latest season - its seasons endpoint lists 2003 through 2023 and no 2027 season at all, and a June and July 2027 scoreboard query returns no events - so as of 2026-11-30 no Tier 1-3 structured source carries the 2027 match schedule yet."
   },
   "recap": {
     "headline": "Spain are world champions",
@@ -1513,10 +1513,10 @@ const WC = {
   ],
   "today": {
     "mode": "roadmap",
-    "date": "Monday, November 23, 2026",
+    "date": "Monday, November 30, 2026",
     "stageLabel": "Between tournaments",
     "tz": "Kickoff times are listed in Eastern Time (ET) whenever there are matches to list. There are none until the Women's World Cup opens in Brazil on June 24, 2027.",
-    "schedNote": "No matches. The Men's World Cup 2026 finished on July 19 and the next tournament is the Women's World Cup, which opens in Brazil on June 24, 2027. England and the Netherlands both won their first-round European play-off ties on October 13, and the next competitive date for a featured nation is now November 27, when the USA host El Salvador in the Concacaf W Championship quarter-finals; England and the Netherlands then play away in the first legs of the European second round on December 1 - the Netherlands in Slovenia at 11:00 AM ET and England against Ukraine in Murcia, Spain, at 12:00 PM ET. The Road to 2027 below has the ties and their dates. This page refreshes weekly and will fill up again once the tournament schedule is published.",
+    "schedNote": "No matches. The Men's World Cup 2026 finished on July 19 and the next tournament is the Women's World Cup, which opens in Brazil on June 24, 2027. The USA qualified for Brazil on November 27 by beating El Salvador 8-0 in the Concacaf W Championship quarter-finals. December 1 is the next busy day for the featured nations: the Netherlands play in Slovenia at 11:00 AM ET and England play Ukraine in Murcia, Spain, at 12:00 PM ET in the first legs of the European second round, and the USA meet Jamaica in the Concacaf semi-finals at 8:30 PM ET. The Road to 2027 below has the ties and their dates. This page refreshes weekly and will fill up again once the tournament schedule is published.",
     "kits": {},
     "games": []
   },
@@ -1531,7 +1531,7 @@ const WC = {
         "color": "#0A3161",
         "confed": "CONCACAF",
         "route": "2026 Concacaf W Championship",
-        "detail": "Not yet qualified, and the draw is now made: the USA host El Salvador in the quarter-finals on Nov 27, 8:30 PM ET, at Texas Health Mansfield Stadium in Mansfield, Texas. Win it and they are through to Brazil; lose it and they drop into a Dec 2 play-in for a place in the inter-confederation play-off."
+        "detail": "Qualified for Brazil 2027. The USA beat El Salvador 8-0 in the quarter-finals on Nov 27 at Texas Health Mansfield Stadium in Mansfield, Texas, which sends them to the World Cup. The Concacaf title is still to play for: they meet Jamaica in the semi-finals on Dec 1 at 8:30 PM ET in Mansfield, with the final on Dec 5 at Shell Energy Stadium in Houston."
       },
       {
         "team": "England",
@@ -1551,7 +1551,7 @@ const WC = {
     "timeline": [
       {"window": "Jul - Aug 2026", "event": "CAF WAFCON", "detail": "Africa's qualifying tournament decides the CAF places, and its window has now closed. No structured source available to this pipeline carries WAFCON, so the African qualifiers are not listed here.", "featured": false},
       {"window": "Oct 9 - 13, 2026", "event": "UEFA play-offs, round 1", "detail": "Two legs each, now complete. England beat Greece 8-1 on aggregate and the Netherlands beat Hungary 11-0, so both advance to round two.", "featured": true},
-      {"window": "Nov 27 - Dec 5, 2026", "event": "Concacaf W Championship", "detail": "The USA's route: quarter-finals Nov 27-28 (USA vs El Salvador, Nov 27 at 8:30 PM ET), semi-finals Dec 1, play-ins Dec 2, the final Dec 5. Quarter-final winners go straight to Brazil.", "featured": true},
+      {"window": "Nov 27 - Dec 5, 2026", "event": "Concacaf W Championship", "detail": "Quarter-finals complete: the USA (8-0 vs El Salvador), Jamaica (3-0 vs Costa Rica), Canada (4-0 vs Panama) and Mexico (4-2 vs Haiti) won and are through to Brazil. Still to come: semi-finals Dec 1 (Canada vs Mexico 5:00 PM ET, USA vs Jamaica 8:30 PM ET), play-ins for the inter-confederation play-off Dec 2, and the third-place match and final Dec 5.", "featured": true},
       {"window": "Dec 1 - 5, 2026", "event": "UEFA play-offs, round 2", "detail": "Europe's remaining direct places and a play-off berth are settled over eight two-legged ties. England play Ukraine and the Netherlands play Slovenia, away on Dec 1 (12:00 PM and 11:00 AM ET) and at home on Dec 5.", "featured": true},
       {"window": "Nov 2026 - Feb 2027", "event": "Inter-confederation play-off", "detail": "Ten teams across two phases contest the final three World Cup places.", "featured": false},
       {"window": "Dec 2026 (expected)", "event": "Final draw", "detail": "Groups are drawn; the knockout bracket can be built once this happens.", "featured": false},
@@ -1569,7 +1569,7 @@ const WC = {
       ]
     },
     "liveNote": "Live fixtures and results will appear here as each qualifying window arrives, from the same structured sources the tracker uses.",
-    "source": "Qualifying fixtures and calendars read directly from the ESPN structured API, queried one date at a time: the UEFA qualifiers (fifa.wworldq.uefa) and the Concacaf W Championship (concacaf.womens.championship). Re-checked 2026-11-23. The first round of the European play-offs finished on Oct 13 (Greece 1-3 England and Hungary 0-8 Netherlands on Oct 9, then England 5-0 Greece and Netherlands 3-0 Hungary). For the second round all eight first legs are listed on Dec 1 and, as of 2026-11-23, every one carries its own kickoff time and venue: Slovenia vs Netherlands at Sportni Park Lendava, 16:00 UTC (11:00 AM ET), and Ukraine vs England at Pinatar Arena in Murcia, Spain, 17:00 UTC (12:00 PM ET). The return legs stay on Dec 5 and now carry individual kickoff times: Netherlands vs Slovenia at Stadion Galgenwaard, 17:00 UTC (12:00 PM ET), and England vs Ukraine at Wembley Stadium, 17:30 UTC (12:30 PM ET). The Concacaf knockout list is unchanged and now names its venues - every quarter-final, semi-final and play-in at Texas Health Mansfield Stadium in Mansfield, Texas, and the third-place match and final at Shell Energy Stadium (the USA host El Salvador at 01:30 UTC on Nov 28, which is Nov 27 at 8:30 PM ET), with semi-finals on Dec 1 (22:00 UTC and 01:30 UTC Dec 2), play-ins on Dec 2 (18:00 and 21:30 UTC) and the third-place match and final on Dec 5 (20:00 and 23:30 UTC). ESPN's fifa.wwc league still reports 2023 as its latest season, so no 2027 draw or match schedule is available yet. No structured source available to this pipeline carries AFC, CAF, CONMEBOL or OFC women's qualifying, so those windows are listed from published calendars only."
+    "source": "Qualifying fixtures and calendars read directly from the ESPN structured API, queried one date at a time: the UEFA qualifiers (fifa.wworldq.uefa) and the Concacaf W Championship (concacaf.womens.championship). Re-checked 2026-11-30. The first round of the European play-offs finished on Oct 13 (Greece 1-3 England and Hungary 0-8 Netherlands on Oct 9, then England 5-0 Greece and Netherlands 3-0 Hungary). For the second round all eight first legs are listed on Dec 1 and, as of 2026-11-30, every one carries its own kickoff time and venue: Slovenia vs Netherlands at Sportni Park Lendava, 16:00 UTC (11:00 AM ET), and Ukraine vs England at Pinatar Arena in Murcia, Spain, 17:00 UTC (12:00 PM ET). The return legs stay on Dec 5 and now carry individual kickoff times: Netherlands vs Slovenia at Stadion Galgenwaard, 17:00 UTC (12:00 PM ET), and England vs Ukraine at Wembley Stadium, 17:30 UTC (12:30 PM ET). The Concacaf quarter-finals are complete, each reported by ESPN as state post, completed, FT: Jamaica 3-0 Costa Rica and United States 8-0 El Salvador (Nov 27 ET), Canada 4-0 Panama and Mexico 4-2 Haiti (Nov 28), all at Texas Health Mansfield Stadium. The semi-finals are listed for Dec 1 in Mansfield (Canada vs Mexico 22:00 UTC, United States vs Jamaica 01:30 UTC Dec 2, which is Dec 1 at 8:30 PM ET), the play-ins for Dec 2 (El Salvador vs Costa Rica 18:00 UTC, Panama vs Haiti 21:30 UTC), and the third-place match and final for Dec 5 at Shell Energy Stadium (20:00 and 23:30 UTC). ESPN's fifa.wwc league still reports 2023 as its latest season, so no 2027 draw or match schedule is available yet. No structured source available to this pipeline carries AFC, CAF, CONMEBOL or OFC women's qualifying, so those windows are listed from published calendars only."
   },
   "bracket": {
     "pending": true,
