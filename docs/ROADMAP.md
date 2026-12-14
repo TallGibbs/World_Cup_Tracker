@@ -1,6 +1,6 @@
 # Roadmap: from Men's 2026 daily tracker to hybrid archive + 2027 tracker
 
-Status as of **July 23, 2026**.
+Status as of **July 23, 2026**; Phase 1 triggered **December 14, 2026** (see "Phase 1 progress" below).
 
 The FIFA Men's World Cup 2026 is complete (Spain beat Argentina 1-0 in the final
 at MetLife Stadium on July 19; England beat France 6-4 in the third-place
@@ -185,13 +185,45 @@ the owner wants the full 2026 tables live on the site after the 2027 pivot.
 
 ---
 
+### Phase 1 progress (2026-12-14 run)
+
+The Dec 11, 2026 draw has happened and the schedule is published in two structured
+sources, parsed directly as JSON: **FIFA's match-calendar API**
+(`https://api.fifa.com/api/v3/calendar/matches?from=2027-06-24T00:00:00Z&to=2027-07-26T00:00:00Z&language=en&count=200`,
+filter `CompetitionName` containing "Women") and **ESPN `fifa.wwc`**, whose 2027 season
+is now live (scoreboard by date, plus `/apis/v2/sports/soccer/fifa.wwc/standings` for
+the groups). They agree on every fixture checked.
+
+- **1.1 done.** `WC.next.iso` = `2027-06-24T16:00:00-03:00` (19:00Z, 3:00 PM ET), Brazil v
+  New Zealand, Estadio do Maracana, Netflix (US). Provisional wording removed.
+- **1.6 advanced.** Every bracket match now carries `kick`/`iso`/`venue`/`tv` and FIFA's
+  `matchNo` (49-64). The official pairings match the tree recorded on 2026-07-24, so no
+  rewiring was needed. **Still `pending:true`** - and it must stay so until `WC.groups`
+  holds the 2027 groups (1.2): with `pending:false` the validator's resolution gate would
+  try to resolve "Winner Group A" against the *men's 2026* Group A, which is complete.
+- **1.7 partly answered.** ESPN `fifa.wwc` now carries 2027 (TV listed as Netflix). The
+  FIFA API is a second, keyless structured source worth adding to the tier list.
+- `WC.roadTo2027` now shows each featured team's group and fixtures; groups:
+  A Brazil, North Korea, New Zealand, PO1 (Austria/El Salvador); B England, Morocco,
+  Colombia, Denmark; C Spain, Australia, Malawi, Argentina; D Canada, China, Italy, PO2
+  (Venezuela/South Africa); E Germany, South Korea, Norway, PO3 (Haiti/Ghana); F France,
+  Iceland, Cameroon, Jamaica; G Netherlands, Algeria, Japan, Mexico; H USA, Philippines,
+  Republic of Ireland, Sweden.
+- **Waiting on the owner** before a run should do them: the cutover design (A vs B), 1.2-1.5
+  (rebuilding `WC.groups`/`WC.teams`/`WC.meta` for 2027 and confirming the featured teams),
+  and **page copy that is now false** - `today.html` roadmap footer ("the final draw and
+  the exact match calendar are still to be published") and `bracket.html` hero/legend
+  ("set after the December 2026 draw", "Slots show group positions until the December
+  2026 draw"). These are page edits, so this run left them for the owner.
+
 ## Open questions
 
 These need an owner decision, or a fact that does not exist yet. Each weekly run
 should re-check whether any has become answerable.
 
-1. **Exact 2027 opening kickoff.** Only the tournament window (24 Jun - 25 Jul
-   2027) is known. Resolved by Phase 1.1 when the schedule drops.
+1. *Resolved 2026-12-14:* **Exact 2027 opening kickoff** is Brazil v New Zealand,
+   2027-06-24 19:00Z at the Maracana (FIFA API + ESPN). Previously only the tournament window (24 Jun - 25 Jul
+   2027) was known. Resolved by Phase 1.1 when the schedule drops.
    *Interim answer:* count down to the start of opening day in Brazil, labelled
    as such.
 

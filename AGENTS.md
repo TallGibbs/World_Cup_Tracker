@@ -223,8 +223,8 @@ standings.**
    ```
    Read `events[].competitions[].status.type.state`: only `"post"` with
    `completed:true` counts; scores are in `competitors[].score`. (Use `fifa.wwc`
-   for the women's tournament - as of 2026-07-23 its latest season is still 2023,
-   so it carries nothing for 2027 yet.)
+   for the women's tournament - as of 2026-12-14 its 2027 season is live with the
+   full schedule; FIFA's own `api.fifa.com/api/v3/calendar/matches` agrees with it.)
 3. **api-football.com (structured JSON, RapidAPI/API-Sports).** Use when the
    `API_FOOTBALL_KEY` environment variable is set:
    ```
