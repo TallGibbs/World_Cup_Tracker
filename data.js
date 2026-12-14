@@ -36,24 +36,24 @@ const WC = {
     "phase": "final",
     "where": "Spain are the FIFA World Cup 2026 champions, beating holders Argentina 1-0 in the final at MetLife Stadium, New Jersey, on Jul 19. England took third place, beating France 6-4 in the play-off in Miami Gardens on Jul 18. The tournament is complete.",
     "standNote": "Final group tables - all 12 groups. Our teams' groups are pinned to the top.",
-    "updated": "December 7, 2026"
+    "updated": "December 14, 2026"
   },
   "next": {
     "tournament": "FIFA Women's World Cup 2027",
     "label": "Counting down to",
-    "eventLabel": "Opening day",
-    "iso": "2027-06-24T00:00:00-03:00",
-    "when": "Thursday, June 24, 2027",
+    "eventLabel": "Opening match: Brazil v New Zealand",
+    "iso": "2027-06-24T16:00:00-03:00",
+    "when": "Thursday, June 24, 2027, 3:00 PM ET (4:00 PM in Rio)",
     "window": "June 24 to July 25, 2027",
-    "venue": "Eight host cities across Brazil",
-    "note": "The match schedule and kickoff times are not published yet, so this counts down to the start of opening day in Brazil, not to a kickoff. It will be repointed at the real opening match once FIFA publishes the schedule.",
+    "venue": "Estadio do Maracana, Rio de Janeiro - Netflix (US)",
+    "note": "This counts down to the real opening kickoff, now that FIFA has published the match schedule after the December 11 draw. Kickoff times are shown in US Eastern Time.",
     "bullets": [
-      "Thirty-two teams, the second and last edition at that size before the tournament expands to forty-eight in 2031.",
-      "Eight host cities - Belo Horizonte, Brasilia, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador and Sao Paulo - all of them 2014 World Cup venues.",
-      "Spain arrive as holders, having won their first women's title in 2023.",
-      "The final draw is on Friday, December 11, 2026 in Rio de Janeiro; group tables, matchday pages and a knockout bracket return to this site once the groups and kickoff times are published."
+      "Hosts Brazil open Group A against New Zealand at the Maracana, with North Korea and the winner of inter-confederation play-off 1 (Austria or El Salvador) completing the group.",
+      "Our three featured teams are all drawn: England in Group B with Morocco, Colombia and Denmark; the Netherlands in Group G with Algeria, Japan and Mexico; and the USA in Group H with the Philippines, the Republic of Ireland and Sweden.",
+      "Holders Spain are in Group C with Australia, Malawi and Argentina. The final is at the Maracana on Sunday, July 25.",
+      "Thirty-two teams, the last edition at that size before the tournament expands to forty-eight in 2031. Three places are still to be decided in the inter-confederation play-offs in February 2027."
     ],
-    "source": "Wikidata Q64979822 (P580 start time 2027-06-24, P582 end time 2027-07-25, P17 country Brazil), cross-checked against the Wikipedia infobox for the 2027 FIFA Women's World Cup (dates 24 June to 25 July, 32 teams, 8 venues). Retrieved 2026-07-23 and re-checked 2026-12-07 with the claims unchanged. ESPN's fifa.wwc API still reports 2023 as its latest season - its seasons endpoint lists 2003 through 2023 and no 2027 season at all, and a June and July 2027 scoreboard query returns no events - so as of 2026-12-07 no Tier 1-3 structured source carries the 2027 match schedule yet. FIFA has confirmed the final draw for Friday, December 11, 2026 at the Museum of Modern Art in Rio de Janeiro (inside.fifa.com media release, read directly 2026-12-07, and the Wikipedia article for the tournament); FIFA says group-stage fixtures, host cities and kickoff times will be confirmed after the draw."
+    "source": "FIFA's own match-calendar API (api.fifa.com/api/v3/calendar/matches, competition FIFA Women's World Cup Brazil 2027), parsed directly as JSON on 2026-12-14: match 1, Brazil v New Zealand, Group A, 2027-06-24T19:00:00Z at the Estadio do Maracana. Cross-checked against ESPN's structured fifa.wwc API (season 2027 now live), which lists the same fixture as event 401940797, 2027-06-24T19:00Z, Estadio do Maracana, Rio de Janeiro, broadcast Netflix (US national), and whose standings endpoint carries the same eight groups. Tournament window from Wikidata Q64979822 (P580 2027-06-24, P582 2027-07-25), unchanged."
   },
   "recap": {
     "headline": "Spain are world champions",
@@ -1513,10 +1513,10 @@ const WC = {
   ],
   "today": {
     "mode": "roadmap",
-    "date": "Monday, December 7, 2026",
+    "date": "Monday, December 14, 2026",
     "stageLabel": "Between tournaments",
     "tz": "Kickoff times are listed in Eastern Time (ET) whenever there are matches to list. There are none until the Women's World Cup opens in Brazil on June 24, 2027.",
-    "schedNote": "No matches. The Men's World Cup 2026 finished on July 19 and the next tournament is the Women's World Cup, which opens in Brazil on June 24, 2027. All three featured nations are now through: the USA qualified on November 27, and England and the Netherlands both won their European second-round ties on December 5 to book their places in Brazil. The next big date is the final draw on Friday, December 11, in Rio de Janeiro, which will set the groups. The Road to 2027 below has the details. This page refreshes weekly and will fill up again once the tournament schedule is published.",
+    "schedNote": "No matches. The Men's World Cup 2026 finished on July 19 and the next tournament is the Women's World Cup in Brazil. The groups were drawn on December 11 and the full schedule is out: Brazil and New Zealand open the tournament at the Maracana on Thursday, June 24, 2027 at 3:00 PM ET. England start against Morocco on June 25, the Netherlands against Algeria on June 28, and the USA against the Philippines on the evening of June 28 (ET). The Road to 2027 below has each featured team's group and fixtures. This page refreshes weekly and becomes the live Today's Games page once the tournament begins.",
     "kits": {},
     "games": []
   },
@@ -1524,38 +1524,21 @@ const WC = {
     "heading": "The Road to Brazil 2027",
     "tag": "Women's World Cup",
     "intro": "The next FIFA World Cup is the women's tournament, and it opens in Brazil on June 24, 2027 - thirty-two teams, eight groups, and hosts Brazil already through. Between now and then, a qualifying race decides who joins them. This page follows that road.",
-    "draw": "FIFA has confirmed the final draw for Friday, December 11, 2026 at the Museum of Modern Art in Rio de Janeiro. There is no bracket to show until then; the three inter-confederation play-off winners will be drawn as placeholders because that play-off is not played until February 2027.",
+    "draw": "The final draw was made on December 11, 2026 in Rio de Janeiro and FIFA has published the full match schedule. The three inter-confederation play-off places were drawn as placeholders: play-off 1 (Austria or El Salvador) in Group A, play-off 2 (Venezuela or South Africa) in Group D and play-off 3 (Haiti or Ghana) in Group E, to be settled in February 2027.",
     "featured": [
-      {
-        "team": "USA",
-        "color": "#0A3161",
-        "confed": "CONCACAF",
-        "route": "2026 Concacaf W Championship",
-        "detail": "Qualified for Brazil 2027. The USA beat El Salvador 8-0 in the quarter-finals on Nov 27 at Texas Health Mansfield Stadium in Mansfield, Texas, which sends them to the World Cup. The Concacaf title is still to play for: they meet Jamaica in the semi-finals on Dec 1 at 8:30 PM ET in Mansfield, with the final on Dec 5 at Shell Energy Stadium in Houston."
-      },
-      {
-        "team": "England",
-        "color": "#CE1124",
-        "confed": "UEFA",
-        "route": "European play-offs",
-        "detail": "England are through to the second round of the European play-offs after beating Greece 8-1 on aggregate (3-1 away on Oct 9, 5-0 at home on Oct 13). Next they face Ukraine, away on Dec 1 at 12:00 PM ET at Pinatar Arena in Murcia, Spain, and at Wembley on Dec 5 at 12:30 PM ET, with the last European places settled in that round."
-      },
-      {
-        "team": "Netherlands",
-        "color": "#F36C21",
-        "confed": "UEFA",
-        "route": "European play-offs",
-        "detail": "The Netherlands are through to the second round of the European play-offs after beating Hungary 11-0 on aggregate (8-0 away on Oct 9, 3-0 at home on Oct 13). Next they face Slovenia, away in Lendava on Dec 1 at 11:00 AM ET and at home in Utrecht on Dec 5 at 12:00 PM ET."
-      }
+      {"team":"USA","color":"#0A3161","confed":"CONCACAF","route":"Group H - Philippines, Republic of Ireland, Sweden","detail":"Qualified on Nov 27 and finished third at the Concacaf W Championship, beating Mexico 3-1 on Dec 5 after a 1-0 semi-final loss to Jamaica. Drawn into Group H: Philippines on Mon Jun 28 at 8:00 PM ET at Estadio Beira-Rio, Porto Alegre; Republic of Ireland on Sun Jul 4 at 3:00 PM ET at Arena Itaquera, Sao Paulo; Sweden on Thu Jul 8 at 8:00 PM ET at Estadio Nacional, Brasilia."},
+      {"team":"England","color":"#CE1124","confed":"UEFA","route":"Group B - Morocco, Colombia, Denmark","detail":"Qualified on Dec 5 by beating Ukraine 7-0 on aggregate in the European play-offs. Drawn into Group B: Morocco on Fri Jun 25 at 3:00 PM ET at Arena Itaquera, Sao Paulo; Colombia on Wed Jun 30 at 5:00 PM ET at Estadio Mineirao, Belo Horizonte; Denmark on Mon Jul 5 at 3:00 PM ET at the Maracana, Rio de Janeiro."},
+      {"team":"Netherlands","color":"#F36C21","confed":"UEFA","route":"Group G - Algeria, Japan, Mexico","detail":"Qualified on Dec 5 by beating Slovenia 7-1 on aggregate in the European play-offs. Drawn into Group G: Algeria on Mon Jun 28 at 2:00 PM ET at Arena Castelao, Fortaleza; Japan on Sat Jul 3 at 7:00 PM ET at the Maracana, Rio de Janeiro; Mexico on Thu Jul 8 at 3:00 PM ET at Arena Castelao, Fortaleza."}
     ],
     "timeline": [
-      {"window": "Jul - Aug 2026", "event": "CAF WAFCON", "detail": "Africa's qualifying tournament decides the CAF places, and its window has now closed. No structured source available to this pipeline carries WAFCON, so the African qualifiers are not listed here.", "featured": false},
-      {"window": "Oct 9 - 13, 2026", "event": "UEFA play-offs, round 1", "detail": "Two legs each, now complete. England beat Greece 8-1 on aggregate and the Netherlands beat Hungary 11-0, so both advance to round two.", "featured": true},
-      {"window": "Nov 27 - Dec 5, 2026", "event": "Concacaf W Championship", "detail": "Complete. The four quarter-final winners - USA, Jamaica, Canada and Mexico - qualified for Brazil. Canada won the title, beating Jamaica 3-1 in the final on Dec 5; the USA beat Mexico 3-1 for third. El Salvador (on penalties against Costa Rica) and Haiti (6-0 against Panama) won the Dec 2 play-ins for the inter-confederation play-off.", "featured": true},
-      {"window": "Dec 1 - 5, 2026", "event": "UEFA play-offs, round 2", "detail": "Complete. England beat Ukraine 7-0 and the Netherlands beat Slovenia 7-1 on aggregate, and both qualify for Brazil. The other winners were Norway, Iceland, Italy, the Republic of Ireland, Sweden and Austria; under UEFA\'s rules the lowest-ranked of the eight winners goes to the inter-confederation play-off instead of qualifying directly.", "featured": true},
-      {"window": "Nov 2026 - Feb 2027", "event": "Inter-confederation play-off", "detail": "Ten teams across two phases contest the final three World Cup places.", "featured": false},
-      {"window": "Dec 11, 2026", "event": "Final draw", "detail": "Confirmed by FIFA for the Museum of Modern Art in Rio de Janeiro. Groups are drawn; the knockout bracket can be built once this happens.", "featured": false},
-      {"window": "Jun 24, 2027", "event": "Brazil 2027 kicks off", "detail": "The opening match of the tournament.", "featured": false}
+      {"window":"Jul - Aug 2026","event":"CAF WAFCON","detail":"Africa's qualifying tournament decided the CAF places. No structured source available to this pipeline carries WAFCON, so the African qualifiers are not listed here.","featured":false},
+      {"window":"Oct 9 - 13, 2026","event":"UEFA play-offs, round 1","detail":"Complete. England beat Greece 8-1 on aggregate and the Netherlands beat Hungary 11-0, so both advanced to round two.","featured":true},
+      {"window":"Nov 27 - Dec 5, 2026","event":"Concacaf W Championship","detail":"Complete. The four quarter-final winners - USA, Jamaica, Canada and Mexico - qualified for Brazil. Canada won the title, beating Jamaica 3-1 in the final on Dec 5; the USA beat Mexico 3-1 for third. El Salvador and Haiti won the Dec 2 play-ins for the inter-confederation play-off.","featured":true},
+      {"window":"Dec 1 - 5, 2026","event":"UEFA play-offs, round 2","detail":"Complete. England beat Ukraine 7-0 and the Netherlands beat Slovenia 7-1 on aggregate, and both qualified for Brazil.","featured":true},
+      {"window":"Dec 11, 2026","event":"Final draw","detail":"Complete. Eight groups drawn in Rio de Janeiro and the full match schedule published: England in Group B, the Netherlands in Group G and the USA in Group H.","featured":true},
+      {"window":"Feb 2027","event":"Inter-confederation play-off","detail":"The last three places: Austria or El Salvador (into Group A), Venezuela or South Africa (Group D) and Haiti or Ghana (Group E).","featured":false},
+      {"window":"Jun 24, 2027","event":"Brazil 2027 kicks off","detail":"Brazil v New Zealand at the Maracana, Rio de Janeiro, at 3:00 PM ET.","featured":false},
+      {"window":"Jul 25, 2027","event":"Final","detail":"At the Maracana, Rio de Janeiro, at 3:00 PM ET.","featured":false}
     ],
     "slots": {
       "note": "Twenty-nine places are decided directly by the six confederations; the last three go to the winners of a ten-team inter-confederation play-off. Brazil take one of CONMEBOL's places as hosts.",
@@ -1568,13 +1551,13 @@ const WC = {
         {"confed": "OFC (Oceania)", "direct": "1 direct", "po": "+1 to play-off"}
       ]
     },
-    "liveNote": "Live fixtures and results will appear here as each qualifying window arrives, from the same structured sources the tracker uses.",
-    "source": "Qualifying fixtures and results read directly from the ESPN structured API, queried one date at a time: the UEFA qualifiers (fifa.wworldq.uefa) and the Concacaf W Championship (concacaf.womens.championship). Re-checked 2026-12-07; every result below was reported by ESPN as state post, completed. European play-offs, round 1 (Oct 9 and 13): Greece 1-3 England, England 5-0 Greece, Hungary 0-8 Netherlands, Netherlands 3-0 Hungary. Round 2 first legs (Dec 1): Slovenia 1-4 Netherlands at Sportni Park Lendava and Ukraine 0-4 England at Pinatar Arena, Murcia; return legs (Dec 5): Netherlands 3-0 Slovenia at Stadion Galgenwaard and England 3-0 Ukraine at Wembley Stadium. ESPN gives the round 2 aggregates as Netherlands 7-1, England 7-0, Norway 9-1 Wales, Iceland 5-2 Portugal, Italy 3-0 Finland, Republic of Ireland 3-0 Poland, Sweden 2-1 Scotland and Austria 2-1 Switzerland. UEFA's regulations send the seven best-ranked round 2 winners (by overall league-phase ranking) straight to Brazil and the eighth to the inter-confederation play-off; the qualified-teams table in the Wikipedia article on UEFA qualifying lists England and the Netherlands among the seven direct qualifiers on Dec 5. Concacaf W Championship: quarter-finals Jamaica 3-0 Costa Rica, United States 8-0 El Salvador (Nov 27 ET), Canada 4-0 Panama, Mexico 4-2 Haiti (Nov 28); semi-finals (Dec 1) Canada 1-0 Mexico and United States 0-1 Jamaica; play-ins (Dec 2) El Salvador 1-1 Costa Rica, El Salvador won 3-1 on penalties, and Panama 0-6 Haiti; third-place match (Dec 5) United States 3-1 Mexico and final Jamaica 1-3 Canada, both at Shell Energy Stadium. ESPN's fifa.wwc league still reports 2023 as its latest season, so no 2027 match schedule is available yet; the Dec 11 draw date comes from FIFA's own media release. No structured source available to this pipeline carries AFC, CAF, CONMEBOL or OFC women's qualifying, so those windows are listed from published calendars only."
+    "liveNote": "Group tables and live matchday pages return here when the tournament starts on June 24, 2027, built from the same structured sources the tracker uses.",
+    "source": "Qualifying fixtures and results read directly from the ESPN structured API, queried one date at a time: the UEFA qualifiers (fifa.wworldq.uefa) and the Concacaf W Championship (concacaf.womens.championship). Re-checked 2026-12-07; every result below was reported by ESPN as state post, completed. European play-offs, round 1 (Oct 9 and 13): Greece 1-3 England, England 5-0 Greece, Hungary 0-8 Netherlands, Netherlands 3-0 Hungary. Round 2 first legs (Dec 1): Slovenia 1-4 Netherlands at Sportni Park Lendava and Ukraine 0-4 England at Pinatar Arena, Murcia; return legs (Dec 5): Netherlands 3-0 Slovenia at Stadion Galgenwaard and England 3-0 Ukraine at Wembley Stadium. ESPN gives the round 2 aggregates as Netherlands 7-1, England 7-0, Norway 9-1 Wales, Iceland 5-2 Portugal, Italy 3-0 Finland, Republic of Ireland 3-0 Poland, Sweden 2-1 Scotland and Austria 2-1 Switzerland. UEFA's regulations send the seven best-ranked round 2 winners (by overall league-phase ranking) straight to Brazil and the eighth to the inter-confederation play-off; the qualified-teams table in the Wikipedia article on UEFA qualifying lists England and the Netherlands among the seven direct qualifiers on Dec 5. Concacaf W Championship: quarter-finals Jamaica 3-0 Costa Rica, United States 8-0 El Salvador (Nov 27 ET), Canada 4-0 Panama, Mexico 4-2 Haiti (Nov 28); semi-finals (Dec 1) Canada 1-0 Mexico and United States 0-1 Jamaica; play-ins (Dec 2) El Salvador 1-1 Costa Rica, El Salvador won 3-1 on penalties, and Panama 0-6 Haiti; third-place match (Dec 5) United States 3-1 Mexico and final Jamaica 1-3 Canada, both at Shell Energy Stadium. The draw outcome and the featured teams' group fixtures (dates, kickoff times, stadiums) were read on 2026-12-14 from FIFA's match-calendar API (api.fifa.com/api/v3/calendar/matches) and cross-checked against ESPN's fifa.wwc API, whose 2027 season is now live and agrees on every fixture. No structured source available to this pipeline carries AFC, CAF, CONMEBOL or OFC women's qualifying, so those windows are listed from published calendars only."
   },
   "bracket": {
     "pending": true,
-    "source": "Standard 32-team knockout structure for the 2027 FIFA Women's World Cup (eight groups, the top two of each reach the Round of 16). Slots show the group positions; teams, kickoff times and venues are filled in after the December 2026 final draw and the FIFA match schedule. Structure recorded 2026-07-24.",
-    "note": "The 2027 FIFA Women's World Cup knockout bracket. Thirty-two teams, eight groups; the top two of each reach the Round of 16. The draw is in December 2026 - until then the bracket shows its shape, from the Round of 16 to the Final.",
+    "source": "FIFA's match-calendar API (api.fifa.com/api/v3/calendar/matches, FIFA Women's World Cup Brazil 2027), parsed directly as JSON on 2026-12-14: matches 49-64 with their slot placeholders (49: 1A v 2B, 50: 1C v 2D, 51: 1B v 2A, 52: 1D v 2C, 53: 1E v 2F, 54: 1G v 2H, 55: 1F v 2E, 56: 1H v 2G; quarter-finals W49 v W50, W53 v W54, W51 v W52, W55 v W56; semi-finals W57 v W58 and W59 v W60), kickoff times and stadiums. The official pairings match the tree recorded here on 2026-07-24. Cross-checked against ESPN's structured fifa.wwc API, which lists the same sixteen knockout dates, times and venues with Netflix as the US broadcaster. The bracket stays pending - slots fill only once each group is complete.",
+    "note": "The 2027 FIFA Women's World Cup knockout bracket. The groups were drawn on December 11, 2026 and FIFA has published the schedule, so every knockout match now carries its date, kickoff time and stadium. Teams fill in as the groups finish; the Round of 16 starts on July 10, 2027 and the final is at the Maracana on July 25.",
     "rounds": [
       {
         "key": "r16",
@@ -1587,6 +1570,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Sat Jul 10, 7:00 PM ET",
+            "iso": "2027-07-10T19:00:00-04:00",
+            "venue": "Arena Castelao, Fortaleza",
+            "tv": "Netflix (US)",
+            "matchNo": 49,
             "feedsInto": "QF-1",
             "feedsSide": "home"
           },
@@ -1597,6 +1585,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Sat Jul 10, 3:00 PM ET",
+            "iso": "2027-07-10T15:00:00-04:00",
+            "venue": "Arena de Pernambuco, Recife",
+            "tv": "Netflix (US)",
+            "matchNo": 50,
             "feedsInto": "QF-1",
             "feedsSide": "away"
           },
@@ -1607,6 +1600,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Mon Jul 12, 3:00 PM ET",
+            "iso": "2027-07-12T15:00:00-04:00",
+            "venue": "Estadio Beira-Rio, Porto Alegre",
+            "tv": "Netflix (US)",
+            "matchNo": 53,
             "feedsInto": "QF-2",
             "feedsSide": "home"
           },
@@ -1617,6 +1615,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Mon Jul 12, 7:00 PM ET",
+            "iso": "2027-07-12T19:00:00-04:00",
+            "venue": "Arena Fonte Nova, Salvador",
+            "tv": "Netflix (US)",
+            "matchNo": 54,
             "feedsInto": "QF-2",
             "feedsSide": "away"
           },
@@ -1627,6 +1630,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Sun Jul 11, 12:00 PM ET",
+            "iso": "2027-07-11T12:00:00-04:00",
+            "venue": "Estadio Mineirao, Belo Horizonte",
+            "tv": "Netflix (US)",
+            "matchNo": 51,
             "feedsInto": "QF-3",
             "feedsSide": "home"
           },
@@ -1637,6 +1645,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Sun Jul 11, 4:00 PM ET",
+            "iso": "2027-07-11T16:00:00-04:00",
+            "venue": "Arena Itaquera, Sao Paulo",
+            "tv": "Netflix (US)",
+            "matchNo": 52,
             "feedsInto": "QF-3",
             "feedsSide": "away"
           },
@@ -1647,6 +1660,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Tue Jul 13, 1:00 PM ET",
+            "iso": "2027-07-13T13:00:00-04:00",
+            "venue": "Arena Castelao, Fortaleza",
+            "tv": "Netflix (US)",
+            "matchNo": 55,
             "feedsInto": "QF-4",
             "feedsSide": "home"
           },
@@ -1657,6 +1675,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Tue Jul 13, 5:00 PM ET",
+            "iso": "2027-07-13T17:00:00-04:00",
+            "venue": "Estadio Nacional, Brasilia",
+            "tv": "Netflix (US)",
+            "matchNo": 56,
             "feedsInto": "QF-4",
             "feedsSide": "away"
           }
@@ -1673,6 +1696,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Fri Jul 16, 7:00 PM ET",
+            "iso": "2027-07-16T19:00:00-04:00",
+            "venue": "Estadio Mineirao, Belo Horizonte",
+            "tv": "Netflix (US)",
+            "matchNo": 57,
             "feedsInto": "SF-1",
             "feedsSide": "home"
           },
@@ -1683,6 +1711,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Fri Jul 16, 3:00 PM ET",
+            "iso": "2027-07-16T15:00:00-04:00",
+            "venue": "Estadio do Maracana, Rio de Janeiro",
+            "tv": "Netflix (US)",
+            "matchNo": 58,
             "feedsInto": "SF-1",
             "feedsSide": "away"
           },
@@ -1693,6 +1726,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Sat Jul 17, 4:00 PM ET",
+            "iso": "2027-07-17T16:00:00-04:00",
+            "venue": "Arena Castelao, Fortaleza",
+            "tv": "Netflix (US)",
+            "matchNo": 59,
             "feedsInto": "SF-2",
             "feedsSide": "home"
           },
@@ -1703,6 +1741,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Sat Jul 17, 12:00 PM ET",
+            "iso": "2027-07-17T12:00:00-04:00",
+            "venue": "Arena Itaquera, Sao Paulo",
+            "tv": "Netflix (US)",
+            "matchNo": 60,
             "feedsInto": "SF-2",
             "feedsSide": "away"
           }
@@ -1719,6 +1762,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Tue Jul 20, 3:00 PM ET",
+            "iso": "2027-07-20T15:00:00-04:00",
+            "venue": "Arena Itaquera, Sao Paulo",
+            "tv": "Netflix (US)",
+            "matchNo": 61,
             "feedsInto": "F-1",
             "feedsSide": "home"
           },
@@ -1729,6 +1777,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Wed Jul 21, 3:00 PM ET",
+            "iso": "2027-07-21T15:00:00-04:00",
+            "venue": "Estadio do Maracana, Rio de Janeiro",
+            "tv": "Netflix (US)",
+            "matchNo": 62,
             "feedsInto": "F-1",
             "feedsSide": "away"
           }
@@ -1745,6 +1798,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Sat Jul 24, 3:00 PM ET",
+            "iso": "2027-07-24T15:00:00-04:00",
+            "venue": "Arena Itaquera, Sao Paulo",
+            "tv": "Netflix (US)",
+            "matchNo": 63,
             "feedsInto": null,
             "feedsSide": null
           }
@@ -1761,6 +1819,11 @@ const WC = {
             "homeTeam": null,
             "awayTeam": null,
             "status": "upcoming",
+            "kick": "Sun Jul 25, 3:00 PM ET",
+            "iso": "2027-07-25T15:00:00-04:00",
+            "venue": "Estadio do Maracana, Rio de Janeiro",
+            "tv": "Netflix (US)",
+            "matchNo": 64,
             "feedsInto": null,
             "feedsSide": null
           }
