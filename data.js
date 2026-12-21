@@ -36,7 +36,7 @@ const WC = {
     "phase": "final",
     "where": "Spain are the FIFA World Cup 2026 champions, beating holders Argentina 1-0 in the final at MetLife Stadium, New Jersey, on Jul 19. England took third place, beating France 6-4 in the play-off in Miami Gardens on Jul 18. The tournament is complete.",
     "standNote": "Final group tables - all 12 groups. Our teams' groups are pinned to the top.",
-    "updated": "December 14, 2026"
+    "updated": "December 21, 2026"
   },
   "next": {
     "tournament": "FIFA Women's World Cup 2027",
@@ -53,7 +53,7 @@ const WC = {
       "Holders Spain are in Group C with Australia, Malawi and Argentina. The final is at the Maracana on Sunday, July 25.",
       "Thirty-two teams, the last edition at that size before the tournament expands to forty-eight in 2031. Three places are still to be decided in the inter-confederation play-offs in February 2027."
     ],
-    "source": "FIFA's own match-calendar API (api.fifa.com/api/v3/calendar/matches, competition FIFA Women's World Cup Brazil 2027), parsed directly as JSON on 2026-12-14: match 1, Brazil v New Zealand, Group A, 2027-06-24T19:00:00Z at the Estadio do Maracana. Cross-checked against ESPN's structured fifa.wwc API (season 2027 now live), which lists the same fixture as event 401940797, 2027-06-24T19:00Z, Estadio do Maracana, Rio de Janeiro, broadcast Netflix (US national), and whose standings endpoint carries the same eight groups. Tournament window from Wikidata Q64979822 (P580 2027-06-24, P582 2027-07-25), unchanged."
+    "source": "FIFA's own match-calendar API (api.fifa.com/api/v3/calendar/matches, competition FIFA Women's World Cup Brazil 2027), parsed directly as JSON on 2026-12-14: match 1, Brazil v New Zealand, Group A, 2027-06-24T19:00:00Z at the Estadio do Maracana. Cross-checked against ESPN's structured fifa.wwc API (season 2027 now live), which lists the same fixture as event 401940797, 2027-06-24T19:00Z, Estadio do Maracana, Rio de Janeiro, broadcast Netflix (US national), and whose standings endpoint carries the same eight groups. Tournament window from Wikidata Q64979822 (P580 2027-06-24, P582 2027-07-25), unchanged. Re-confirmed on 2026-12-21: ESPN fifa.wwc still lists event 401940797, Brazil v New Zealand, 2027-06-24T19:00Z, Estadio do Maracana, status pre."
   },
   "recap": {
     "headline": "Spain are world champions",
@@ -1513,7 +1513,7 @@ const WC = {
   ],
   "today": {
     "mode": "roadmap",
-    "date": "Monday, December 14, 2026",
+    "date": "Monday, December 21, 2026",
     "stageLabel": "Between tournaments",
     "tz": "Kickoff times are listed in Eastern Time (ET) whenever there are matches to list. There are none until the Women's World Cup opens in Brazil on June 24, 2027.",
     "schedNote": "No matches. The Men's World Cup 2026 finished on July 19 and the next tournament is the Women's World Cup in Brazil. The groups were drawn on December 11 and the full schedule is out: Brazil and New Zealand open the tournament at the Maracana on Thursday, June 24, 2027 at 3:00 PM ET. England start against Morocco on June 25, the Netherlands against Algeria on June 28, and the USA against the Philippines on the evening of June 28 (ET). The Road to 2027 below has each featured team's group and fixtures. This page refreshes weekly and becomes the live Today's Games page once the tournament begins.",
